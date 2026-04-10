@@ -1,0 +1,95 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "STU-.YYYY.-.#####",
+ "creation": "2026-04-09 12:52:44.954668",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_n5a1",
+  "name1",
+  "age",
+  "dob",
+  "course",
+  "amended_from",
+  "stud_section",
+  "table_fnds"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_n5a1",
+   "fieldtype": "Section Break",
+   "label": "Student detail"
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "label": "Name"
+  },
+  {
+   "fieldname": "age",
+   "fieldtype": "Int",
+   "label": "age"
+  },
+  {
+   "fieldname": "dob",
+   "fieldtype": "Date",
+   "label": "DOB"
+  },
+  {
+   "fieldname": "course",
+   "fieldtype": "Data",
+   "label": "Course"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Student",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "stud_section",
+   "fieldtype": "Section Break",
+   "label": "stud"
+  },
+  {
+   "fieldname": "table_fnds",
+   "fieldtype": "Table",
+   "options": "pritish"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-04-10 12:18:39.616015",
+ "modified_by": "Administrator",
+ "module": "Frappe Erpnext Training",
+ "name": "Student",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "sofia.shaik@promantia.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
